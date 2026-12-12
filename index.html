@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guia do Jogador 5.5</title>
+<meta name="description" content="Guia do Jogador de D&D 5.5 em português: criador de fichas passo a passo, vários personagens, classes, espécies, magias, equipamento e regras.">
+<meta name="theme-color" content="#8a2f26">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Guia do Jogador D&D 5.5">
+<meta property="og:description" content="Crie fichas passo a passo e consulte classes, espécies, magias e regras de D&D 5.5.">
+<meta property="og:image" content="assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Marcellus&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.8a3.5 3.5 0 010 6.4M18 14.4c2.2.7 3.5 2.6 3.5 5.6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="i-sheet" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></symbol>
+<symbol id="i-sword" viewBox="0 0 24 24"><path d="M14.5 4.5L20 4l-.5 5.5L9 20l-5-5zM4 20l3-3M9 15l-2.5 2.5"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C4 10 9 5 20 4c0 11-5 16-13 15zM5 19l8-8"/></symbol>
+<symbol id="i-scroll" viewBox="0 0 24 24"><path d="M8 4h10a2 2 0 012 2v1H10M8 4a2 2 0 00-2 2v12a2 2 0 01-2 2h12a2 2 0 002-2v-2M8 4v14M10 7v10a2 2 0 002 2"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.6-8 9-4.8-1.4-8-4.5-8-9V6z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19V5M8 7h7"/></symbol>
+<symbol id="i-dice" viewBox="0 0 24 24"><path d="M12 2.5l8 4.5v10l-8 4.5-8-4.5V7zM12 2.5v19M4 7l8 5 8-5"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></symbol>
+<symbol id="i-half" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 010 18z" fill="currentColor"/></symbol>
+</defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Guia do Jogador 5.5, início">
+      <img src="assets/logo.svg" alt="" width="38" height="38">
+      <span><strong>Guia do Jogador</strong><small>D&amp;D 5.5</small></span>
+    </a>
+    <nav class="main" id="nav" aria-label="Seções"></nav>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="Alternar tema"></button>
+  </div>
+</header>
+
+<main class="wrap" id="app"></main>
+
+<nav class="bottom" id="bottom" aria-label="Navegação principal"></nav>
+
+<footer>
+  <div class="wrap">
+    <div class="fl"><img src="assets/logo.svg" alt="" width="28" height="28">Guia do Jogador D&amp;D 5.5</div>
+    <p>Projeto de fãs, gratuito e sem fins lucrativos. Os textos são resumos em português feitos a partir de regras abertas; consulte os livros oficiais para o texto completo. Compatível com a 5ª edição (5E compatible).</p>
+    <p>This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd" target="_blank" rel="noopener">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode" target="_blank" rel="noopener">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/data2.js"></script>
+<script src="js/data3.js"></script>
+<script src="js/core.js"></script>
+<script src="js/levelup.js"></script>
+<script src="js/sheet.js"></script>
+<script src="js/wizard.js"></script>
+<script src="js/books.js"></script>
+<script>G.start();</script>
+</body>
+</html>
